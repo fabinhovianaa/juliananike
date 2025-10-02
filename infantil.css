@@ -1,0 +1,66 @@
+/* Infantil - Estilos Específicos */
+.hero {
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?ixlib=rb-4.0.3&auto=format&fit=crop&w=1840&q=80') !important;
+    background-size: cover !important;
+    background-position: center !important;
+}
+
+.kids-age-filter {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 40px;
+    flex-wrap: wrap;
+}
+
+.age-btn {
+    padding: 10px 20px;
+    border: 2px solid #3498db;
+    background: white;
+    color: #3498db;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: all 0.3s;
+}
+
+.age-btn:hover, .age-btn.active {
+    background: #3498db;
+    color: white;
+}
+
+.kids-features {
+    background: #f8f9fa;
+    padding: 40px 5%;
+    margin: 40px 0;
+}
+
+.features-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    text-align: center;
+}
+
+.feature-item i {
+    font-size: 40px;
+    color: #3498db;
+    margin-bottom: 15px;
+}
+
+.feature-item h3 {
+    color: #333;
+    margin-bottom: 10px;
+    font-size: 18px;
+}
+
+.feature-item p {
+    color: #666;
+    font-size: 14px;
+}
+
+.kids-size-guide {
+    margin: 20px 0;
+    font-size: 14px;
+    color: #666;
+}
